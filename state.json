@@ -56,7 +56,7 @@
    "sob": "2026-12-06T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-09T20:00:00+00:00",
+ "last_bar": "2026-12-09T21:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -69,11 +69,11 @@
  },
  "scen": {
   "ifvg|H4|-1|2026-12-07T00:00:00+00:00": {
-   "at": "2026-12-09T17:27:57.165245+00:00",
+   "at": "2026-12-09T21:39:27.777906+00:00",
    "bot": 3790.61791,
    "name": "IFVG vendeur H4",
    "side": -1,
-   "stage": "new",
+   "stage": "dead",
    "tf": "H4",
    "top": 3792.93932
   },
@@ -91,26 +91,27 @@
   "H4-S-3747.70",
   "H1-B-3784.85",
   "H4-B-3798.81",
-  "H1-S-3736.98"
+  "H1-S-3736.98",
+  "H1-B-3816.79"
  ],
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ⭐⭐⭐⭐☆ 4/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▼)",
    "✓ Liquidité prise : le plus haut d'hier (PDH) (3798,81)",
-   "✓ Prix dans une zone OB H4",
+   "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en premium (cher)",
-   "✓ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
-   "👉 MON AVIS : ✅ setup solide. Je le prendrais si TradingView confirme l'entrée."
+   "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
+   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
    "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
    "✓ Liquidité prise : le plus bas d'hier (PDL) (3754,84)",
-   "✓ Prix dans une zone IFVG H4",
+   "✗ Prix dans un FVG/OB H1 ou H4",
    "✗ Prix en discount (pas cher)",
-   "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
+   "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ]
  },
