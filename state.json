@@ -56,7 +56,7 @@
    "sob": "2026-12-06T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-09T22:30:00+00:00",
+ "last_bar": "2026-12-09T23:30:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -99,7 +99,7 @@
   "-1": [
    "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▼)",
-   "✓ Liquidité prise : le haut de la session d'Asie (3784,85)",
+   "✓ Une BSL a été prise (acheteurs piégés)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
@@ -108,7 +108,7 @@
   "1": [
    "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Liquidité prise : le bas de la session d'Asie (3736,98)",
+   "✓ Une SSL a été prise (vendeurs piégés)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✗ Prix en discount (pas cher)",
    "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
