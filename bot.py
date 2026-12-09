@@ -31,6 +31,8 @@ MEMORY_BARS = 20
 MIN_RR = 1.5
 ENTRY_RR = 2.0
 SL_BUFFER = 0.30
+KILLZONES_ON = True           # V7.4 : alertes "setup" seulement pendant London et New York
+KILLZONES = [("London", 8 * 60, 11 * 60), ("New York", 13 * 60, 16 * 60)]   # heures de Paris (or = horaires Forex)
 MIN_SL_ATR = 1.0              # V7.3 : le SL n'est jamais a moins de 1 ATR (M15) du prix
 ZONE_LOOKBACK = 8
 RETEST_BARS = 16
@@ -58,6 +60,23 @@ INTERVALS = {
 # ====================================================
 def now_utc():
     return dt.datetime.now(dt.timezone.utc)
+
+
+def paris_minutes(t):
+    try:
+        from zoneinfo import ZoneInfo
+        p = t.astimezone(ZoneInfo("Europe/Paris"))
+    except Exception:
+        p = t + dt.timedelta(hours=TZ_OFFSET_H)
+    return p.hour * 60 + p.minute
+
+
+def killzone_now(t):
+    m = paris_minutes(t)
+    for name, a, b in KILLZONES:
+        if a <= m < b:
+            return name
+    return None
 
 
 def paris(t):
@@ -740,7 +759,7 @@ def setup_text(a, s):
     head = "🔔 SETUP POSSIBLE À L'ACHAT" if up else "🔔 SETUP POSSIBLE À LA VENTE"
     lines = [f"{head} sur l'OR (XAU/USD)",
              f"Le robot pense qu'{'un achat' if up else 'une vente'} se prépare en M15. Ouvre TradingView pour confirmer 👀",
-             f"🕐 {paris(a['bar']['t'])} · prix ≈ {px(a['c'])}", "",
+             f"🕐 {paris(a['bar']['t'])} · prix ≈ {px(a['c'])}" + (f" · ⏰ killzone {killzone_now(a['bar']['t'])}" if killzone_now(a['bar']['t']) else ""), "",
              "💎 Pourquoi :", "- " + situation(a)]
     if (b["sweptS"] if up else b["sweptB"]):
         lines.append("- " + ("Une SSL vient d'être prise : vendeurs piégés" if up else "Une BSL vient d'être prise : acheteurs piégés"))
@@ -977,8 +996,12 @@ def main():
     if st.get("last_bar") != last_bar:          # une seule analyse par bougie M15
         st["last_bar"] = last_bar
         setups = st.setdefault("setup", {})
+        kz = killzone_now(a["bar"]["t"])
         for s, p in a["plan"].items():
             if not p["ok"]:
+                continue
+            if KILLZONES_ON and kz is None:
+                print("Setup ignore : hors killzone")
                 continue
             prev = setups.get(str(s))
             if prev and now_utc() - dt.datetime.fromisoformat(prev) < dt.timedelta(hours=SETUP_COOLDOWN_H):
