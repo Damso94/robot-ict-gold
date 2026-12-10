@@ -1,7 +1,7 @@
 {
  "briefing": "2026-12-10|London",
  "cal": {
-  "at": "2026-12-10T02:59:57.778409+00:00",
+  "at": "2026-12-10T10:38:19.630913+00:00",
   "events": [
    {
     "t": "2026-12-09T19:00:00+00:00",
@@ -57,7 +57,7 @@
    "sob": "2026-12-09T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-10T08:30:00+00:00",
+ "last_bar": "2026-12-10T10:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -133,7 +133,7 @@
    "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
    "✓ Une SSL a été prise (vendeurs piégés)",
-   "✓ Prix dans une zone IFVG H4",
+   "✓ Prix dans une zone OB H1",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
    "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
