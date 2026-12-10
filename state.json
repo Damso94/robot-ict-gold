@@ -1,7 +1,7 @@
 {
  "briefing": "2026-12-10|New York",
  "cal": {
-  "at": "2026-12-10T16:39:24.546853+00:00",
+  "at": "2026-12-10T22:57:33.025109+00:00",
   "events": [
    {
     "t": "2026-12-09T19:00:00+00:00",
@@ -57,7 +57,7 @@
    "sob": "2026-12-09T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-10T21:15:00+00:00",
+ "last_bar": "2026-12-10T22:30:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -132,7 +132,7 @@
   "1": [
    "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Liquidité prise : le plus bas d'hier (PDL) (3720,33)",
+   "✓ Liquidité prise : le bas de la session d'Asie (3754,92)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
