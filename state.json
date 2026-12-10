@@ -56,7 +56,7 @@
    "sob": "2026-12-06T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-10T02:30:00+00:00",
+ "last_bar": "2026-12-10T04:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -97,10 +97,10 @@
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ⭐☆☆☆☆ 1/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▼)",
    "✓ Une BSL a été prise (acheteurs piégés)",
-   "✗ Prix dans un FVG/OB H1 ou H4",
+   "✓ Prix dans une zone OB H4",
    "✗ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
