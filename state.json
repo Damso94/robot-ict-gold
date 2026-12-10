@@ -43,7 +43,7 @@
    "bob": "2026-12-10T01:00:00+00:00",
    "bull": "2026-12-10T09:00:00+00:00",
    "eqH": "2026-12-06T13:00:00+00:00",
-   "eqL": "2026-12-04T17:00:00+00:00",
+   "eqL": "2026-12-10T12:00:00+00:00",
    "ev": "2026-12-09T20:00:00+00:00",
    "sob": ""
   },
@@ -57,7 +57,7 @@
    "sob": "2026-12-09T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-10T12:00:00+00:00",
+ "last_bar": "2026-12-10T14:00:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -78,7 +78,7 @@
    "bot": 3788.76642,
    "name": "BREAKER vendeur H4",
    "side": -1,
-   "stage": "new",
+   "stage": "inzone",
    "tf": "H4",
    "top": 3796.28123
   },
@@ -121,22 +121,22 @@
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ☆☆☆☆☆ 0/5",
+   "⭐ NOTE : ⭐☆☆☆☆ 1/5",
    "✗ Daily et H4 vont dans le même sens (▼)",
    "✗ Une BSL a été prise (acheteurs piégés)",
-   "✗ Prix dans un FVG/OB H1 ou H4",
+   "✓ Prix dans une zone OB H4",
    "✗ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
+   "⭐ NOTE : ⭐⭐⭐⭐☆ 4/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
    "✓ Une SSL a été prise (vendeurs piégés)",
    "✓ Prix dans une zone IFVG H4",
    "✓ Prix en discount (pas cher)",
-   "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
+   "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
+   "👉 MON AVIS : ✅ setup solide. Je le prendrais si TradingView confirme l'entrée."
   ]
  },
  "week": "2026-50"
