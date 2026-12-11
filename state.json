@@ -37,6 +37,7 @@
    }
   ]
  },
+ "dash_id": 81,
  "journal": {
   "H1": {
    "bear": "2026-12-10T20:00:00+00:00",
@@ -57,7 +58,7 @@
    "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-11T21:00:00+00:00",
+ "last_bar": "2026-12-11T22:45:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -153,14 +154,22 @@
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
+   "⭐ NOTE : ⭐☆☆☆☆ 1/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Liquidité prise : le plus bas d'hier (PDL) (3681,98)",
-   "✓ Prix dans une zone breaker H1",
+   "✗ Une SSL a été prise (vendeurs piégés)",
+   "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
+   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ]
+ },
+ "suivi": {
+  "s1": false,
+  "s2": false,
+  "s3": false,
+  "side": -1,
+  "zkey": "breaker vendeur|H4|3788.8",
+  "zone": "breaker vendeur H4 3788,77–3796,28"
  },
  "tg_offset": 115602479,
  "week": "2026-50"
