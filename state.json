@@ -39,25 +39,25 @@
  },
  "journal": {
   "H1": {
-   "bear": "2026-12-10T00:00:00+00:00",
-   "bob": "2026-12-10T01:00:00+00:00",
-   "bull": "2026-12-10T09:00:00+00:00",
+   "bear": "2026-12-10T20:00:00+00:00",
+   "bob": "",
+   "bull": "2026-12-11T05:00:00+00:00",
    "eqH": "2026-12-06T13:00:00+00:00",
    "eqL": "2026-12-10T12:00:00+00:00",
-   "ev": "2026-12-09T20:00:00+00:00",
+   "ev": "2026-12-10T18:00:00+00:00",
    "sob": ""
   },
   "H4": {
-   "bear": "2026-12-06T20:00:00+00:00",
-   "bob": "",
+   "bear": "2026-12-10T16:00:00+00:00",
+   "bob": "2026-12-11T00:00:00+00:00",
    "bull": "2026-12-06T08:00:00+00:00",
    "eqH": "2026-11-10T16:00:00+00:00",
    "eqL": "",
-   "ev": "2026-12-09T20:00:00+00:00",
-   "sob": "2026-12-09T20:00:00+00:00"
+   "ev": "2026-12-10T16:00:00+00:00",
+   "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-11T06:30:00+00:00",
+ "last_bar": "2026-12-11T08:30:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -67,7 +67,8 @@
   "taken": true
  },
  "playbook": {
-  "day": "2026-12-10"
+  "S|le plus bas d'hier (PDL)": true,
+  "day": "2026-12-11"
  },
  "scen": {
   "brk|H4|-1|2026-12-10T00:00:00+00:00": {
@@ -107,6 +108,16 @@
    "stage": "dead",
    "tf": "H4",
    "top": 3783.38949
+  },
+  "ifvg|H4|1|2026-12-11T04:00:00+00:00": {
+   "announced": true,
+   "at": "2026-12-11T08:48:58.213775+00:00",
+   "bot": 3682.96995,
+   "name": "IFVG acheteur H4",
+   "side": 1,
+   "stage": "new",
+   "tf": "H4",
+   "top": 3695.4915
   }
  },
  "sent": [
@@ -130,13 +141,13 @@
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
+   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Une SSL a été prise (vendeurs piégés)",
+   "✓ Liquidité prise : le plus bas d'hier (PDL) (3681,98)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
-   "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
+   "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
+   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ]
  },
  "tg_offset": 115602478,
