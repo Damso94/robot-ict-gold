@@ -41,23 +41,23 @@
   "H1": {
    "bear": "2026-12-10T20:00:00+00:00",
    "bob": "",
-   "bull": "2026-12-11T05:00:00+00:00",
+   "bull": "2026-12-11T08:00:00+00:00",
    "eqH": "2026-12-06T13:00:00+00:00",
    "eqL": "2026-12-10T12:00:00+00:00",
    "ev": "2026-12-10T18:00:00+00:00",
-   "sob": ""
+   "sob": "2026-12-11T11:00:00+00:00"
   },
   "H4": {
    "bear": "2026-12-10T16:00:00+00:00",
    "bob": "2026-12-11T00:00:00+00:00",
-   "bull": "2026-12-06T08:00:00+00:00",
+   "bull": "2026-12-11T00:00:00+00:00",
    "eqH": "2026-11-10T16:00:00+00:00",
    "eqL": "",
    "ev": "2026-12-10T16:00:00+00:00",
    "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-11T11:45:00+00:00",
+ "last_bar": "2026-12-11T13:30:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -90,6 +90,16 @@
    "stage": "dead",
    "tf": "H4",
    "top": 3809.94177
+  },
+  "combo|H4|1|2026-12-11T00:00:00+00:00": {
+   "announced": true,
+   "at": "2026-12-11T13:45:09.902350+00:00",
+   "bot": 3649.55317,
+   "name": "OB + FVG acheteur H4",
+   "side": 1,
+   "stage": "new",
+   "tf": "H4",
+   "top": 3696.11004
   },
   "ifvg|H4|-1|2026-12-07T00:00:00+00:00": {
    "at": "2026-12-09T21:39:27.777906+00:00",
@@ -132,22 +142,22 @@
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
+   "⭐ NOTE : ⭐⭐⭐⭐☆ 4/5",
    "✓ Daily et H4 vont dans le même sens (▼)",
    "✓ Une BSL a été prise (acheteurs piégés)",
-   "✗ Prix dans un FVG/OB H1 ou H4",
+   "✓ Prix dans une zone OB H1",
    "✗ Prix en premium (cher)",
-   "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
+   "✓ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
+   "👉 MON AVIS : ✅ setup solide. Je le prendrais si TradingView confirme l'entrée."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
    "✓ Liquidité prise : le plus bas d'hier (PDL) (3681,98)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
-   "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
+   "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
+   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ]
  },
  "tg_offset": 115602478,
