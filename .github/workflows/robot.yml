@@ -1,0 +1,47 @@
+name: Robot ICT Gold
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # toutes les 15 minutes
+    - cron: "5,10,20,25,35,40,50,55 13-17 * * 1-5"   # OPR : en plus, toutes les 5 min l'apres-midi (heure UTC)
+    - cron: "40 5 * * 1-5"    # SESSION London : reste allume jusqu'a 11h15 Paris (demarre 6h40 Paris en hiver)
+    - cron: "40 10 * * 1-5"   # SESSION New York : reste allume jusqu'a 17h45 Paris (demarre 11h40 Paris en hiver)
+  workflow_dispatch:          # bouton "Run workflow" pour lancer un test a la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot-ict-gold
+  cancel-in-progress: false
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358       # les sessions durent jusqu'a ~5h45 ; un passage normal dure 1 minute
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installation
+        run: pip install requests
+
+      - name: Analyse du marche
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_MODE: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: python bot.py
+
+      - name: Sauvegarde de la memoire du robot
+        if: always()
+        run: |
+          git config user.name "robot-ict-gold"
+          git config user.email "robot-ict-gold@users.noreply.github.com"
+          git add state.json cache.json || true
+          git diff --cached --quiet || (git commit -m "Memoire du robot" && git push)
