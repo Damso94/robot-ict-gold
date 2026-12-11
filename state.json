@@ -64,7 +64,8 @@
  "opr": {
   "box": true,
   "day": "2026-12-11",
-  "taken": true
+  "taken": true,
+  "trade": true
  },
  "playbook": {
   "S|le plus bas d'hier (PDL)": true,
