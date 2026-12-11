@@ -57,7 +57,7 @@
    "sob": "2026-12-09T20:00:00+00:00"
   }
  },
- "last_bar": "2026-12-11T01:30:00+00:00",
+ "last_bar": "2026-12-11T03:00:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -130,9 +130,9 @@
    "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
-   "⭐ NOTE : ⭐☆☆☆☆ 1/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✗ Une SSL a été prise (vendeurs piégés)",
+   "✓ Une SSL a été prise (vendeurs piégés)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
