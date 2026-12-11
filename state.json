@@ -57,7 +57,7 @@
    "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-11T18:15:00+00:00",
+ "last_bar": "2026-12-11T19:45:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -144,22 +144,22 @@
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✓ Daily et H4 vont dans le même sens (▼)",
    "✗ Une BSL a été prise (acheteurs piégés)",
    "✓ Prix dans une zone OB H4",
    "✗ Prix en premium (cher)",
-   "✓ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
+   "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
+   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
+   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
    "✓ Liquidité prise : le plus bas d'hier (PDL) (3681,98)",
-   "✗ Prix dans un FVG/OB H1 ou H4",
+   "✓ Prix dans une zone breaker H1",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
+   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ]
  },
  "tg_offset": 115602479,
