@@ -37,7 +37,7 @@
    }
   ]
  },
- "dash_id": 107,
+ "dash_id": 110,
  "events": [
   [
    "2026-12-12T03:43:07.167117+00:00",
@@ -64,7 +64,7 @@
    "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-12T03:15:00+00:00",
+ "last_bar": "2026-12-12T04:45:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -160,9 +160,9 @@
    "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ],
   "1": [
-   "⭐ NOTE : ⭐☆☆☆☆ 1/5",
+   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✗ Une SSL a été prise (vendeurs piégés)",
+   "✓ Une SSL a été prise (vendeurs piégés)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
