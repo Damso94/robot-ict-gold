@@ -1,7 +1,7 @@
 {
- "briefing": "2026-12-11|New York",
+ "briefing": "2026-12-12|London",
  "cal": {
-  "at": "2026-12-12T02:12:03.154971+00:00",
+  "at": "2026-12-12T08:30:49.928754+00:00",
   "events": [
    {
     "t": "2026-12-09T19:00:00+00:00",
@@ -37,7 +37,7 @@
    }
   ]
  },
- "dash_id": 113,
+ "dash_id": 121,
  "events": [
   [
    "2026-12-12T03:43:07.167117+00:00",
@@ -46,13 +46,13 @@
  ],
  "journal": {
   "H1": {
-   "bear": "2026-12-10T20:00:00+00:00",
+   "bear": "2026-12-11T13:00:00+00:00",
    "bob": "",
-   "bull": "2026-12-11T08:00:00+00:00",
+   "bull": "2026-12-11T20:00:00+00:00",
    "eqH": "2026-12-06T13:00:00+00:00",
    "eqL": "2026-12-10T12:00:00+00:00",
    "ev": "2026-12-10T18:00:00+00:00",
-   "sob": "2026-12-11T11:00:00+00:00"
+   "sob": ""
   },
   "H4": {
    "bear": "2026-12-10T16:00:00+00:00",
@@ -61,10 +61,10 @@
    "eqH": "2026-11-10T16:00:00+00:00",
    "eqL": "",
    "ev": "2026-12-10T16:00:00+00:00",
-   "sob": "2026-12-10T08:00:00+00:00"
+   "sob": "2026-12-11T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-12T06:15:00+00:00",
+ "last_bar": "2026-12-12T08:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -76,8 +76,9 @@
   "trade": true
  },
  "playbook": {
-  "S|le plus bas d'hier (PDL)": true,
-  "day": "2026-12-11"
+  "B|le haut de la session d'Asie": true,
+  "S|le bas de la session d'Asie": true,
+  "day": "2026-12-12"
  },
  "scen": {
   "brk|H4|-1|2026-12-10T00:00:00+00:00": {
@@ -153,7 +154,7 @@
   "-1": [
    "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✓ Daily et H4 vont dans le même sens (▼)",
-   "✓ Une BSL a été prise (acheteurs piégés)",
+   "✓ Liquidité prise : le haut de la session d'Asie (3729,19)",
    "✓ Prix dans une zone OB H4",
    "✗ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
@@ -162,7 +163,7 @@
   "1": [
    "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Une SSL a été prise (vendeurs piégés)",
+   "✓ Liquidité prise : le bas de la session d'Asie (3728,94)",
    "✗ Prix dans un FVG/OB H1 ou H4",
    "✓ Prix en discount (pas cher)",
    "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
