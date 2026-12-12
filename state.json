@@ -37,7 +37,13 @@
    }
   ]
  },
- "dash_id": 103,
+ "dash_id": 107,
+ "events": [
+  [
+   "2026-12-12T03:43:07.167117+00:00",
+   "💧 BSL prise : les acheteurs sont piégés, le setup devient plus fort."
+  ]
+ ],
  "journal": {
   "H1": {
    "bear": "2026-12-10T20:00:00+00:00",
@@ -58,7 +64,7 @@
    "sob": "2026-12-10T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-12T01:45:00+00:00",
+ "last_bar": "2026-12-12T03:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -145,13 +151,13 @@
  "setup": {},
  "stars_cache": {
   "-1": [
-   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
+   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✓ Daily et H4 vont dans le même sens (▼)",
-   "✗ Une BSL a été prise (acheteurs piégés)",
+   "✓ Une BSL a été prise (acheteurs piégés)",
    "✓ Prix dans une zone OB H4",
    "✗ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
+   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ],
   "1": [
    "⭐ NOTE : ⭐☆☆☆☆ 1/5",
@@ -165,7 +171,7 @@
  },
  "suivi": {
   "s1": false,
-  "s2": false,
+  "s2": true,
   "s3": false,
   "side": -1,
   "zkey": "breaker vendeur|H4|3788.8",
