@@ -1,43 +1,27 @@
 {
  "briefing": "2026-12-12|New York",
  "cal": {
-  "at": "2026-12-12T14:57:06.731214+00:00",
+  "at": "2026-12-13T23:38:54.135492+00:00",
   "events": [
    {
-    "t": "2026-12-09T19:00:00+00:00",
-    "title": "Federal Funds Rate"
+    "t": "2026-12-15T13:30:00+00:00",
+    "title": "Core PPI m/m"
    },
    {
-    "t": "2026-12-09T19:00:00+00:00",
-    "title": "FOMC Economic Projections"
+    "t": "2026-12-15T13:30:00+00:00",
+    "title": "PPI m/m"
    },
    {
-    "t": "2026-12-09T19:00:00+00:00",
-    "title": "FOMC Statement"
+    "t": "2026-12-16T13:30:00+00:00",
+    "title": "Core Retail Sales m/m"
    },
    {
-    "t": "2026-12-09T19:30:00+00:00",
-    "title": "FOMC Press Conference"
-   },
-   {
-    "t": "2026-12-10T13:30:00+00:00",
-    "title": "Core CPI m/m"
-   },
-   {
-    "t": "2026-12-10T13:30:00+00:00",
-    "title": "Core CPI y/y"
-   },
-   {
-    "t": "2026-12-10T13:30:00+00:00",
-    "title": "CPI m/m"
-   },
-   {
-    "t": "2026-12-10T13:30:00+00:00",
-    "title": "CPI y/y"
+    "t": "2026-12-16T13:30:00+00:00",
+    "title": "Retail Sales m/m"
    }
   ]
  },
- "dash_id": 161,
+ "dash_id": 175,
  "events": [
   [
    "2026-12-12T03:43:07.167117+00:00",
@@ -45,6 +29,14 @@
   ],
   [
    "2026-12-12T11:17:38.353649+00:00",
+   "💧 BSL prise : les acheteurs sont piégés, le setup devient plus fort."
+  ],
+  [
+   "2026-12-13T23:38:54.549627+00:00",
+   "⚡ SSL H1 3729,64 cassée"
+  ],
+  [
+   "2026-12-13T23:38:54.569374+00:00",
    "💧 BSL prise : les acheteurs sont piégés, le setup devient plus fort."
   ]
  ],
@@ -68,7 +60,7 @@
    "sob": "2026-12-11T08:00:00+00:00"
   }
  },
- "last_bar": "2026-12-12T17:00:00+00:00",
+ "last_bar": "2026-12-13T23:15:00+00:00",
  "news_warned": [
   "2026-12-09T19:30:00+00:00FOMC Press Conference"
  ],
@@ -151,32 +143,33 @@
   "H1-S-3736.98",
   "H1-B-3816.79",
   "H1-S-3754.92",
-  "H4-S-3720.33"
+  "H4-S-3720.33",
+  "H1-S-3729.64"
  ],
  "setup": {},
  "stars_cache": {
   "-1": [
    "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✓ Daily et H4 vont dans le même sens (▼)",
-   "✓ Liquidité prise : le haut de la session d'Asie (3729,19)",
-   "✓ Prix dans une zone OB H4",
-   "✗ Prix en premium (cher)",
+   "✓ Une BSL a été prise (acheteurs piégés)",
+   "✗ Prix dans un FVG/OB H1 ou H4",
+   "✓ Prix en premium (cher)",
    "✗ Confirmation M15 : cassure ▼ (CHoCH/BOS) récente",
    "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ],
   "1": [
-   "⭐ NOTE : ⭐⭐☆☆☆ 2/5",
+   "⭐ NOTE : ⭐⭐⭐☆☆ 3/5",
    "✗ Daily et H4 vont dans le même sens (▲)",
-   "✓ Liquidité prise : le bas de la session d'Asie (3728,94)",
-   "✗ Prix dans un FVG/OB H1 ou H4",
-   "✓ Prix en discount (pas cher)",
-   "✗ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
-   "👉 MON AVIS : 🔴 setup faible. Je ne le prendrais pas : trop d'éléments manquent."
+   "✓ Une SSL a été prise (vendeurs piégés)",
+   "✓ Prix dans une zone FVG H1",
+   "✗ Prix en discount (pas cher)",
+   "✓ Confirmation M15 : cassure ▲ (CHoCH/BOS) récente",
+   "👉 MON AVIS : 🟠 setup moyen. Seulement avec une petite taille, ou je passe mon tour."
   ]
  },
  "suivi": {
   "s1": false,
-  "s2": false,
+  "s2": true,
   "s3": false,
   "side": -1,
   "zkey": "breaker vendeur|H4|3788.8",
