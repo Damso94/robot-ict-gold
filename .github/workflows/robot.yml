@@ -1,0 +1,46 @@
+name: Robot ICT EURUSD
+
+on:
+  schedule:
+    - cron: "*/15 6-17 * * 1-5"   # toutes les 15 min, du lundi au vendredi, de 7h a 18h45 (heure de Paris en hiver)
+    - cron: "15 20 * * 5"         # vendredi soir : ferme le trade en cours avant le week-end
+    - cron: "0 17 * * 0"          # dimanche 18h : bilan de la semaine
+  workflow_dispatch:              # bouton "Run workflow" : t'envoie "ou on en est" tout de suite
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robot-ict-eurusd
+  cancel-in-progress: false
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installation
+        run: pip install requests matplotlib
+
+      - name: Analyse du marche
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_MODE: ${{ github.event_name }}
+        run: python bot.py
+
+      - name: Sauvegarde de la memoire du robot
+        if: always()
+        run: |
+          git config user.name "robot-ict"
+          git config user.email "robot-ict@users.noreply.github.com"
+          git add state.json cache.json 2>/dev/null || true
+          git add chart_now.png chart_plan.png 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Memoire du robot" && git pull --rebase && git push)
