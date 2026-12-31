@@ -10,7 +10,8 @@
   ]
  },
  "day_msgs": [
-  "2026-12-31|london_end"
+  "2026-12-31|london_end",
+  "2026-12-31|ny"
  ],
  "events": [
   {
@@ -70,7 +71,8 @@
   "2026-12-24|London|-1",
   "2026-12-24|New York|-1",
   "2026-12-29|New York|-1",
-  "2026-12-31|London|-1"
+  "2026-12-31|London|-1",
+  "2026-12-31|New York|-1"
  ],
  "symbol": "EUR/USD",
  "target": null,
